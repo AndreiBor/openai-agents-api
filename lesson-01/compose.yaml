@@ -1,0 +1,7 @@
+name: agents-lesson-01
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:18081:8080"
+
